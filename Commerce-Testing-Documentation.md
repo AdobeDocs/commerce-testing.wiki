@@ -77,6 +77,8 @@ Adding a new page is considered an advanced task. You should fork the repo and w
    1. Add a new entry to the [multi-level side navigation](https://github.com/adobe/aio-theme#multi-level-side-navigation) using JSON.
    1. Save your changes.
 
+1. Create a pull request.
+
 ## Deploy the site
 
 This repo uses GitHub Actions to deploy the site to Microsoft Azure static site hosting. You can deploy to staging or production using the same workflow.
