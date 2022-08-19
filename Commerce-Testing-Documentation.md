@@ -87,6 +87,8 @@ Adding a new page is considered an advanced task. You should fork the repo and w
 
 ## Deploy the site
 
+> **NOTE:** Access to the deployment workflows is currently restricted to members of the Pangolins team.
+
 This repo uses GitHub Actions to deploy the site to Microsoft Azure static site hosting. You can deploy to staging or production using the same workflow.
 
 ### Staging
