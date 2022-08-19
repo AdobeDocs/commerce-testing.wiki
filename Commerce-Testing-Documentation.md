@@ -19,7 +19,6 @@ The `commerce-testing` repo is a [Gatsby](https://www.gatsbyjs.com/) project tha
 - Adding a new page
 - Deploying the site to the staging environment
 - Deploying the site to the production environment
-- Indexing new or updated content for site search
 
 ## Edit a page
 
@@ -97,12 +96,6 @@ You should only deploy the `main` branch to the production environment: https://
 1. Select the `main` branch.
 1. Use the default option for **Clean cache** (`no`).
 1. Click **Run workflow**.
-
-## Index the site for search
-
-Indexing
-
-1. Click **Actions** > **Deployment** > **Run workflow**.
 
 
 
