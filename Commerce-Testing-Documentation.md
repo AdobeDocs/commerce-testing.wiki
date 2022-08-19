@@ -77,7 +77,7 @@ Adding a new page is considered an advanced task. You should fork the repo and w
 
 ## Deploy the site
 
-This repo uses GitHub Actions to deploy the site to Microsoft Azure static site hosting.
+This repo uses GitHub Actions to deploy the site to Microsoft Azure static site hosting. You can deploy to staging or production using the same workflow.
 
 ### Staging
 
@@ -91,6 +91,8 @@ You can deploy a working branch to a non-production staging environment for revi
 ### Production
 
 You should only deploy the `main` branch to the production environment: https://developer.adobe.com/commerce/testing/
+
+To deploy the site after merging a pull request with the `main` branch:
 
 1. Click **Actions** > **Deployment** > **Run workflow**.
 1. Select the `main` branch.
