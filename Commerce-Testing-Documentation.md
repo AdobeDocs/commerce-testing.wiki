@@ -23,11 +23,11 @@ The `commerce-testing` repo is a [Gatsby](https://www.gatsbyjs.com/) project tha
 
 ## Edit a page
 
-To edit an existing page, you can either use the GitHub web interface (easy) or fork this repo and work locally (advanced).
+To edit an existing page, you can either use the GitHub web interface (simple) or fork this repo and work locally (advanced).
 
 ### GitHub web interface
 
-To edit any page using the GitHub web interface:
+For simple updates to a single page, you can use the GitHub web interface.
 
 1. Click the **Edit in GitHub** button at the top of any documentation page:
 
@@ -38,13 +38,43 @@ To edit any page using the GitHub web interface:
 
    The `main` branch is protected, so you cannot commit directly to it.
 
-   
    ![Screen Shot 2022-08-19 at 11 35 47 AM](https://user-images.githubusercontent.com/13662379/185666478-1a1a43a1-10ce-4002-bfa6-6f9268745316.png)
 
 1. Click **Propose changes**.
 1. Request a review from a team member who has write access to the repo.
 
+### Fork
+
+For complex updates to multiple pages, you should fork the repo and work locally. See the [GitHub docs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) for instructions.
+
 ## Add a new page
+
+Adding a new page is considered an advanced task. You should fork the repo and work locally, then [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork).
+
+1. Fork the repo.
+1. Navigate to your local project.
+1. Create a new `.md` file in the `src/pages/` directory.
+1. Add the appropriate metadata to the top of the file.
+
+   ```yml
+   ---
+   title: New page
+   description: Description required for SEO best practices.
+   ---
+
+1. Add a first-level heading. It should match the metadata `title` property.
+
+   ```
+   # New page
+   ```
+
+1. Add content. See existing files for examples.
+
+1. Add the new file to the navigation. In most cases, you will only need to update an existing section (`src/data/navigation/sections/`). You will not need to add a new header (`src/data/navigation/header.js`).
+
+   1. For Functional Acceptance Testing updates, open the `src/data/navigation/sections/framework.js/` file.
+   1. Add a new entry to the [multi-level side navigation](https://github.com/adobe/aio-theme#multi-level-side-navigation) using JSON.
+   1. Save your changes.
 
 ## Deploy the site
 
