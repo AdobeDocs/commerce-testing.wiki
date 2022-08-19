@@ -8,7 +8,7 @@ The `commerce-testing` repo contains source files (primarily Markdown) for the [
 
 As a maintainer, your primary task will involve editing content in the `.md` files. However, you may also need to edit `.js` files to update the site navigation. Both `.md` and `.js` files are stored in the `src/` directory. See the following for a description of the structure of the `src/` directory:
 
-- `src/data/`: Contains `.js` files that control site navigation.
+- `src/data/navigation/`: Contains `.js` files that control site navigation.
 - `src/pages/`: Contains `.md` files that include documentation (also includes images, such as `.png` and `.svg`).
 
 # Common maintenance tasks
