@@ -77,6 +77,12 @@ Adding a new page is considered an advanced task. You should fork the repo and w
    1. Add a new entry to the [multi-level side navigation](https://github.com/adobe/aio-theme#multi-level-side-navigation) using JSON.
    1. Save your changes.
 
+1. Build the site locally to verify your changes and that the navigation works as expected.
+
+   ```
+   yarn dev
+   ```
+
 1. Create a pull request.
 
 ## Deploy the site
