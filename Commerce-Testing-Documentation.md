@@ -41,6 +41,7 @@ For simple updates to a single page, you can use the GitHub web interface.
    ![Screen Shot 2022-08-19 at 11 35 47 AM](https://user-images.githubusercontent.com/13662379/185666478-1a1a43a1-10ce-4002-bfa6-6f9268745316.png)
 
 1. Click **Propose changes**.
+1. Complete the pull request template.
 1. Request a review from a team member who has write access to the repo.
 
 ### Fork
