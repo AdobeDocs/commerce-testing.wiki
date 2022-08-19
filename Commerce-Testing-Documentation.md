@@ -32,6 +32,7 @@ For simple updates to a single page, you can use the GitHub web interface.
 
    ![Screen Shot 2022-08-19 at 11 33 51 AM](https://user-images.githubusercontent.com/13662379/185665713-c408df64-bdba-4b70-8d19-d7b46f6948a0.png)
 
+1. Edit the file.
 1. Add a commit message.
 1. Click **Create a new branch for this commit and start a pull request**.
 
