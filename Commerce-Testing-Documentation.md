@@ -4,6 +4,8 @@ This wiki provides detailed work instructions for maintaining the [Commerce Test
 
 The `commerce-testing` repo contains source files (primarily Markdown) for the [Application Testing](https://developer.adobe.com/commerce/testing/guide/) and [Functional Acceptance Testing](https://devdocs.magento.com/mftf/docs/introduction.html) guides.
 
+> NOTE: Members of the [`mftf-maintainers`](https://github.com/orgs/AdobeDocs/teams/mftf-maintainers) team have write access to this repo, but write access is not necessary to fork and create pull requests.
+
 # Project structure
 
 As a maintainer, your primary task will involve editing content in the `.md` files. However, you may also need to edit `.js` files to update the site navigation. Both `.md` and `.js` files are stored in the `src/` directory. See the following for a description of the structure of the `src/` directory:
